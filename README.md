@@ -1,8 +1,4 @@
-<p align="center">
-  <a href="https://github.com/sameersaify/portfolio">
-    <img src="./assets/hero.svg" alt="Sameer Saifi — Full-Stack Developer Hero Section" width="100%" />
-  </a>
-</p>
+
 
 <p align="center">
   <em>A sleek, single-file interactive portfolio featuring a dark crimson-and-black aesthetic, cursor-responsive voxel assembly hero portrait, floating ember particles, and synced viewable + downloadable resume modals.</em>
